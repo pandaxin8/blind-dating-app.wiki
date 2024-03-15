@@ -1,0 +1,2 @@
+- Embeds images of wireframes as appropriate
+- Describe the user journey for profile creation and the key steps in matching process.
